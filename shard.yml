@@ -1,0 +1,10 @@
+name: ara4841
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Sustainable Fashion Organizer — sustainable fashion organizer with cards, collections, records and shared responsibilities (ARA 4841, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4841:
+    main: src/main.cr
